@@ -1,0 +1,17 @@
+{
+    "company_name": "safefire services",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start": "08:00",
+        "end": "18:00",
+        "timezone": "unknown"
+    },
+    "services_supported": [
+        "extinguisher maintenance"
+    ],
+    "emergency_definition": [
+        "sprinkler leak"
+    ],
+    "questions_or_unknowns": [],
+    "emergency_routing_rules": "transfer to phone tree"
+}

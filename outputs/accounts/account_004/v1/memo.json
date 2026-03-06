@@ -1,0 +1,17 @@
+{
+    "company_name": "safefire services",
+    "business_hours": {
+        "days": "Monday-Friday",
+        "start": "09:00",
+        "end": "17:00",
+        "timezone": "unknown"
+    },
+    "services_supported": [
+        "sprinkler services",
+        "fire alarm services"
+    ],
+    "emergency_definition": [
+        "sprinkler leak"
+    ],
+    "questions_or_unknowns": []
+}

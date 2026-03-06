@@ -1,0 +1,30 @@
+{
+  "name": "Clara Agent Automation",
+  "nodes": [
+    {
+      "name": "Demo Transcript Input",
+      "type": "trigger",
+      "description": "Start workflow when demo transcript is provided"
+    },
+    {
+      "name": "Run Extraction Script",
+      "type": "executeCommand",
+      "command": "python scripts/extract_demo_data.py"
+    },
+    {
+      "name": "Generate Agent Prompt",
+      "type": "executeCommand",
+      "command": "python scripts/generate_prompt.py"
+    },
+    {
+      "name": "Generate Agent Spec",
+      "type": "executeCommand",
+      "command": "python scripts/generate_agent_spec.py"
+    },
+    {
+      "name": "Save Outputs",
+      "type": "executeCommand",
+      "command": "python scripts/save_outputs.py"
+    }
+  ]
+}
