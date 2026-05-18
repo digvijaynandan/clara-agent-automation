@@ -236,17 +236,7 @@ The system does not hallucinate missing information.
 
 ---
 
-# Automation Orchestrator
 
-A sample workflow diagram is included showing how this pipeline can be orchestrated using n8n.
-
-Workflow export:
-
-```
-workflows/n8n_workflow.json
-```
-
----
 
 ## LLM Usage
 
